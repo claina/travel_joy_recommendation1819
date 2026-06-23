@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelBloom</title>
+
+```
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+    }
+
+    nav {
+        background: #333;
+        padding: 15px;
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    nav input {
+        padding: 8px;
+        margin-left: auto;
+    }
+
+    nav button {
+        padding: 8px 12px;
+        cursor: pointer;
+    }
+
+    .hero {
+        background-image: url("borabora.jpeg");
+        background-size: cover;
+        background-position: center;
+        color: white;
+        text-align: center;
+        padding: 120px 20px;
+    }
+
+    .hero h1 {
+        font-size: 50px;
+        margin-bottom: 20px;
+    }
+
+    .hero p {
+        font-size: 20px;
+        max-width: 800px;
+        margin: auto;
+    }
+
+    .book-btn {
+        margin-top: 20px;
+        padding: 12px 25px;
+        background: #ff9800;
+        color: white;
+        border: none;
+        cursor: pointer;
+        font-size: 16px;
+    }
+
+    .intro {
+        padding: 40px;
+        text-align: center;
+    }
+
+    .social-links {
+        text-align: center;
+        padding: 20px;
+    }
+
+    .social-links a {
+        margin: 0 10px;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    #results {
+        padding: 20px;
+    }
+
+    .card {
+        border: 1px solid #ddd;
+        padding: 15px;
+        margin: 15px;
+        border-radius: 10px;
+    }
+
+    .card img {
+        width: 300px;
+        height: 200px;
+        object-fit: cover;
+    }
+
+    footer {
+        background: #333;
+        color: white;
+        text-align: center;
+        padding: 15px;
+    }
+</style>
+```
+
+</head>
+
+<body>
+
+```
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact Us</a>
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search beach, temple, Australia">
+
+    <button onclick="searchRecommendation()">Search</button>
+
+    <button onclick="resetResults()">Reset</button>
+</nav>
+
+<section class="hero">
+
+    <h1>Explore Dream Destinations</h1>
+
+    <p>
+        Discover breathtaking beaches, cultural landmarks,
+        ancient temples, and unforgettable travel experiences
+        around the world.
+    </p>
+
+    <button class="book-btn">Book Now</button>
+
+</section>
+
+<section class="intro">
+
+    <h2>Welcome to TravelBloom</h2>
+
+    <p>
+        TravelBloom helps travelers discover exciting destinations,
+        explore different cultures, and find memorable experiences.
+        Search for beaches, temples, or countries to begin your
+        next adventure.
+    </p>
+
+</section>
+
+<div class="social-links">
+    <a href="https://facebook.com" target="_blank">Facebook</a>
+    <a href="https://instagram.com" target="_blank">Instagram</a>
+    <a href="https://twitter.com" target="_blank">Twitter</a>
+    <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+</div>
+
+<div id="results"></div>
+
+<footer>
+    <p>© 2026 TravelBloom. All Rights Reserved.</p>
+</footer>
+
+<script src="travel_recommendation.js"></script>
+```
+
+</body>
+
+</html>

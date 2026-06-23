@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelBloom</title>
+
+```
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+    }
+
+    nav {
+        background: #222;
+        padding: 15px;
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+
+    nav h2 {
+        color: white;
+        margin-right: 20px;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    nav input {
+        margin-left: auto;
+        padding: 8px;
+        width: 220px;
+    }
+
+    nav button {
+        padding: 8px 12px;
+        cursor: pointer;
+    }
+
+    .hero {
+        background-image: url("borabora.jpeg");
+        background-size: cover;
+        background-position: center;
+        height: 500px;
+        color: white;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .hero h1 {
+        font-size: 55px;
+        margin-bottom: 20px;
+    }
+
+    .hero p {
+        font-size: 20px;
+        width: 70%;
+        line-height: 1.6;
+    }
+
+    .book-btn {
+        margin-top: 25px;
+        padding: 12px 25px;
+        background: orange;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        font-size: 18px;
+        cursor: pointer;
+    }
+
+    .book-btn:hover {
+        background: darkorange;
+    }
+
+    .intro {
+        padding: 50px;
+        text-align: center;
+    }
+
+    .intro h2 {
+        margin-bottom: 20px;
+    }
+
+    .intro p {
+        line-height: 1.8;
+        font-size: 18px;
+    }
+
+    #results {
+        padding: 30px;
+    }
+
+    .card {
+        border: 1px solid #ddd;
+        padding: 15px;
+        margin: 20px;
+        border-radius: 10px;
+    }
+
+    .card img {
+        width: 350px;
+        height: 220px;
+        object-fit: cover;
+        border-radius: 10px;
+    }
+
+    .footer-social {
+        text-align: center;
+        margin-top: 30px;
+        margin-bottom: 15px;
+    }
+
+    .footer-social a {
+        text-decoration: none;
+        margin: 0 20px;
+        color: #333;
+        font-weight: bold;
+        font-size: 18px;
+    }
+
+    footer {
+        background: #222;
+        color: white;
+        text-align: center;
+        padding: 15px;
+        margin-top: 20px;
+    }
+</style>
+```
+
+</head>
+
+<body>
+
+```
+<!-- Navigation -->
+
+<nav>
+
+    <h2>TravelBloom</h2>
+
+    <a href="index.html">Home</a>
+
+    <a href="about.html">About Us</a>
+
+    <a href="contact.html">Contact Us</a>
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search beach, temple, Australia">
+
+    <button onclick="searchRecommendation()">
+        Search
+    </button>
+
+    <button onclick="resetResults()">
+        Reset
+    </button>
+
+</nav>
+
+<!-- Hero Section -->
+
+<section class="hero">
+
+    <h1>EXPLORE DREAM DESTINATIONS</h1>
+
+    <p>
+        Discover breathtaking beaches, ancient temples,
+        vibrant cultures, and unforgettable destinations
+        around the world.
+    </p>
+
+    <button
+        class="book-btn"
+        onclick="window.location.href='contact.html'">
+        Book Now
+    </button>
+
+</section>
+
+<!-- Introduction -->
+
+<section class="intro">
+
+    <h2>Welcome To TravelBloom</h2>
+
+    <p>
+        TravelBloom helps travelers discover amazing destinations, explore diverse cultures, and experience unforgettable adventures around the world.
+         Whether you are seeking relaxing beach vacations, 
+         historic temples, vibrant cities, or breathtaking natural landscapes, our platform
+        provides personalized travel recommendations to inspire your next journey. 
+         We believe that travel is more than visiting new places—it is about creating lifelong memories, 
+         connecting with different cultures, and broadening your perspective. Let TravelBloom be your trusted companion in planning exciting trips and discovering hidden gems across the globe. 
+         Our carefully curated recommendations ensure that every traveler finds destinations that match their interests and travel goals. 
+         Start exploring today and turn your dream vacation into an unforgettable reality.
+
+    </p>
+
+</section>
+
+<!-- Search Results -->
+
+<div id="results"></div>
+
+<!-- Social Media Links -->
+
+<div class="footer-social">
+
+    <a href="https://facebook.com" target="_blank">
+        Facebook
+    </a>
+
+    <a href="https://instagram.com" target="_blank">
+        Instagram
+    </a>
+
+    <a href="https://twitter.com" target="_blank">
+        Twitter
+    </a>
+
+    <a href="https://linkedin.com" target="_blank">
+        LinkedIn
+    </a>
+
+</div>
+
+<!-- Footer -->
+
+<footer>
+    <p>© 2026 TravelBloom. All Rights Reserved.</p>
+</footer>
+
+<script src="travel_recommendation.js"></script>
+```
+
+</body>
+
+</html>

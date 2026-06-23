@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - TravelBloom</title>
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+        nav {
+            background-color: #222;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-right: 20px;
+            font-weight: bold;
+        }
+
+        .main-container {
+            display: flex;
+            justify-content: space-between;
+            gap: 50px;
+            padding: 50px;
+        }
+
+        .contact-info {
+            width: 40%;
+        }
+
+        .booking-form {
+            width: 60%;
+        }
+
+        .contact-info h1,
+        .booking-form h1 {
+            margin-bottom: 20px;
+        }
+
+        .contact-info p {
+            margin-bottom: 15px;
+            line-height: 1.6;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            padding: 12px;
+            margin-top: 8px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        button {
+            background-color: #222;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background-color: #444;
+        }
+
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 768px) {
+
+            .main-container {
+                flex-direction: column;
+            }
+
+            .contact-info,
+            .booking-form {
+                width: 100%;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact Us</a>
+    </nav>
+
+    <!-- Contact + Booking Section -->
+
+    <div class="main-container">
+
+        <!-- Left Side -->
+
+        <div class="contact-info">
+
+            <h1>Contact Us</h1>
+
+            <p>
+                We'd love to hear from you!
+            </p>
+
+            <p>
+                📍 Address: TravelBloom, Chennai, India
+            </p>
+
+            <p>
+                📞 Phone: +91 98765 43210
+            </p>
+
+            <p>
+                📧 Email: info@travelbloom.com
+            </p>
+
+            <p>
+                🕒 Working Hours:
+                Monday - Friday (9:00 AM - 6:00 PM)
+            </p>
+
+        </div>
+
+        <!-- Right Side -->
+
+        <div class="booking-form">
+
+            <h1>Book Your Trip</h1>
+
+            <form>
+
+                <label>Name</label>
+                <input
+                    type="text"
+                    placeholder="Enter your name"
+                    required>
+
+                <label>Email</label>
+                <input
+                    type="email"
+                    placeholder="Enter your email"
+                    required>
+
+                <label>Destination</label>
+                <input
+                    type="text"
+                    placeholder="Australia, Japan, Brazil..."
+                    required>
+
+                <label>Travel Date</label>
+                <input
+                    type="date"
+                    required>
+
+                <label>Number of Travelers</label>
+                <input
+                    type="number"
+                    min="1"
+                    required>
+
+                <label>Special Requests</label>
+                <textarea
+                    rows="4"
+                    placeholder="Enter any special requests"></textarea>
+
+                <button type="submit">
+                    Book Trip
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+
+    <footer>
+        <p>© 2026 TravelBloom. All Rights Reserved.</p>
+    </footer>
+
+</body>
+
+</html>
